@@ -76,9 +76,11 @@ For more information, see the https://linuxize.com/post/how-to-install-postgresq
 ## Install test models to db
 0. Set environment vars (see below)
 ### Windows
-1. python prepare_db.py
+1. venv\Scripts\activate.bat
+2. flask db upgrade
+3. 
 ### Linux (Debian & Ubuntu)
-1. python3 prepare_db.py runserver
+1. python3 prepare_db.py
 
 ***
 
