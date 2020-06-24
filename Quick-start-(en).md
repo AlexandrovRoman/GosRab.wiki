@@ -18,7 +18,7 @@ git clone https://github.com/AlexandrovRoman/FlaskBasic.git ./FlaskBasic
 
 ***
 
-## Install latest python3
+## Install latest python3 (skip if installed)
 
 ### Windows
 1. Download latest installer: https://www.python.org/downloads/windows/
